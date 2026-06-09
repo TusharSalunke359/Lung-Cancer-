@@ -1,0 +1,16 @@
+smoking_status,cancer_stage,total_patients
+1,,138
+,,138
+0,,136
+0,Stage II,85
+0,Stage IV,78
+1,Stage II,70
+,Stage II,67
+1,Stage III,66
+,Stage IV,66
+1,Stage IV,66
+,Stage I,66
+0,Stage I,65
+,Stage III,59
+0,Stage III,53
+1,Stage I,47

@@ -1,0 +1,16 @@
+city,gender,total_patients
+,Male,144
+,Female,134
+,,132
+Bangalore,Female,77
+Bangalore,Male,76
+Delhi,,75
+Bangalore,,72
+Mumbai,Female,69
+Pune,Male,69
+Mumbai,,64
+Delhi,Female,61
+Pune,,61
+Mumbai,Male,58
+Delhi,Male,55
+Pune,Female,53

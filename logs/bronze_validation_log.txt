@@ -1,0 +1,12 @@
+2026-02-12 15:08:05.073394 - diagnosis_information_uncleaned.csv | Records: 1200, Nulls: 1622, Duplicates: 0
+2026-02-12 15:08:05.107886 - followup_outcome_uncleaned.csv | Records: 1200, Nulls: 1368, Duplicates: 0
+2026-02-12 15:08:05.186155 - lifestyle_risk_factors_uncleaned.csv | Records: 1200, Nulls: 4476, Duplicates: 0
+2026-02-12 15:08:05.267845 - medical_test_results_uncleaned.csv | Records: 1200, Nulls: 3906, Duplicates: 0
+2026-02-12 15:08:05.297732 - patient_demographic_uncleaned.csv | Records: 1200, Nulls: 2864, Duplicates: 0
+2026-02-12 15:08:05.307528 - symptom_based_uncleaned.csv | Records: 1200, Nulls: 5408, Duplicates: 0
+2026-06-09 13:05:02.626530 - diagnosis_information_uncleaned.csv | Records: 1200, Nulls: 1622, Duplicates: 0
+2026-06-09 13:05:02.696616 - followup_outcome_uncleaned.csv | Records: 1200, Nulls: 1368, Duplicates: 0
+2026-06-09 13:05:02.732667 - lifestyle_risk_factors_uncleaned.csv | Records: 1200, Nulls: 4476, Duplicates: 0
+2026-06-09 13:05:02.759777 - medical_test_results_uncleaned.csv | Records: 1200, Nulls: 3906, Duplicates: 0
+2026-06-09 13:05:02.784436 - patient_demographic_uncleaned.csv | Records: 1200, Nulls: 2864, Duplicates: 0
+2026-06-09 13:05:02.807028 - symptom_based_uncleaned.csv | Records: 1200, Nulls: 5408, Duplicates: 0
